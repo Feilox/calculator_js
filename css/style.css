@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(255, 0, 191);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+
+    }
+    .wrapper{
+    background-color: rgb(241, 235, 239);
+    padding: 30px;
+    border-radius:10px;
+    box-shadow: 0 4px 8px rgb(0,0,0, 0 0.5);
+    text-align: center;
+    }
+    label{
+        display:block;
+        margin-bottom:5px;
+        color:#555;
+    }
+    .put-in{
+        margin: bottom 15px;
+    }
+    input[type="text"]{
+        width:calc(100%-22px) ;
+        border: 1px solid #555;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .btn{
+        display:flex;
+        justify-content: space-evenly;
+        margin: 20px;
+    }
+    button{
+        padding: 10px 20px;
+        border: none;
+        background-color: coral;
+        color: aliceblue;
+        border-radius: 10px;
+        font-size:12px;
+        
+    }
